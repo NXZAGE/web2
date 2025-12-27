@@ -1,0 +1,25 @@
+<%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
+
+<%@ page import="java.util.concurrent.CopyOnWriteArrayList" %>
+<%@ page import="com.itmo.nxzage.POJO.HitLog" %>
+<%@ page import="java.util.List" %>
+
+
+<table class="log-table" id="log-table">
+  <tbody>
+    <tr class="log-tr">
+      <th class="log-td">X</th>
+      <th class="log-td">Y</th>
+      <th class="log-td">R</th>
+      <th class="log-td">HIT</th>
+      <th class="log-td">Execution</th>
+      <th class="log-td">Timestamp</th>
+    </tr>
+  </tbody>
+</table>
+
+<script>
+  const PARSED_HIT_LOG = JSON.parse('${hit_log_json}');
+</script>
+
+

@@ -1,0 +1,1 @@
+export const API = "/web2/api/check-hit";

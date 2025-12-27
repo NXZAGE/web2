@@ -1,0 +1,85 @@
+@import "colors";
+@import "vars";
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-left: $main-lr-shift;
+  width: $canvas-width;
+  padding: 0rem 1rem 0rem 0rem;
+
+  .control {
+    justify-content: space-between;
+    display: flex;
+    flex-direction: raw;
+    margin-bottom: 4%;
+    .control-input {
+      width: 50%;
+      font-weight: 400;
+    }
+
+    input.control-input,
+    select.control-input {
+      border-radius: 0.2rem;
+      padding-left: 0.3rem;
+      background-color: $foreground-color-light;
+      border: none;
+      border-bottom: 2px solid $accent-color;
+      outline: none;
+      color: $font-color;
+    }
+  }
+
+  .select-wrapper {
+    position: relative; // Контейнер для абсолютной стрелки
+    width: 50%; // Наследуем ширину от .control-input
+
+    select {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+
+      font-size: inherit;
+      font-family: inherit;
+    }
+
+    #xSelect {
+      width: 100%;
+    }
+
+    &::after {
+      content: "▾";
+      display: inline-block;
+
+      position: absolute;
+      top: 50%;
+      right: 10px;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: #555;
+      font-size: 1rem;
+    }
+  }
+
+  #submit-btn {
+    display: block;
+    text-align: center;
+    margin-top: auto;
+    margin-bottom: 0;
+    background-color: $accent-color;
+    color: $foreground-color;
+
+    &:hover {
+      cursor: pointer;
+    }
+  }
+}
+
+.map {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}

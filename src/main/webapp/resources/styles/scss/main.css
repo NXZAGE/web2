@@ -1,0 +1,171 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: rgb(21, 21, 21);
+  color: #FFF;
+  font-family: "Quantico", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-size: inherit;
+}
+
+button,
+input {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+.main-header {
+  background-color: rgb(224, 144, 255);
+  padding: 0.5rem 10rem;
+  color: rgb(21, 21, 21);
+  display: flex;
+  width: calc(100% - 10rem - 10rem);
+  justify-content: space-between;
+}
+.main-header .logo.item-group {
+  display: flex;
+  flex-direction: raw;
+  width: 400px;
+}
+.main-header .logo.item-group #logo {
+  font-size: 40px;
+  height: -moz-min-content;
+  height: min-content;
+}
+.main-header .logo.item-group #logo h1::after {
+  content: "T:469638";
+  font-size: 14px;
+  color: rgb(164, 94, 192);
+  margin-left: 0.5rem;
+}
+
+#log-table-container {
+  padding: 0;
+  margin: 0.5rem 10rem 0.5rem 10rem;
+  box-sizing: border-box;
+}
+#log-table-container .log-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin: auto;
+}
+#log-table-container .log-table .log-tr .log-td {
+  text-align: left;
+  border-bottom: 1px solid rgb(224, 144, 255);
+  width: 13%;
+}
+#log-table-container .log-table .log-tr .log-td:nth-child(6) {
+  width: 35%;
+  text-align: right;
+}
+
+.main-button {
+  text-decoration: none;
+  display: inline;
+  margin-left: 10rem;
+  margin-top: 1rem;
+  text-align: center;
+  padding: 0.25rem 0.5rem 0.25rem 0.5rem;
+  background-color: rgb(224, 144, 255);
+  border: 1px solid #FFF;
+  border-radius: 0.3rem;
+  color: #FFF;
+  font-size: 20px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-left: 10rem;
+  width: 440px;
+  padding: 0rem 1rem 0rem 0rem;
+}
+.controls .control {
+  justify-content: space-between;
+  display: flex;
+  flex-direction: raw;
+  margin-bottom: 4%;
+}
+.controls .control .control-input {
+  width: 50%;
+  font-weight: 400;
+}
+.controls .control input.control-input,
+.controls .control select.control-input {
+  border-radius: 0.2rem;
+  padding-left: 0.3rem;
+  background-color: rgb(34, 31, 31);
+  border: none;
+  border-bottom: 2px solid rgb(224, 144, 255);
+  outline: none;
+  color: #FFF;
+}
+.controls .select-wrapper {
+  position: relative;
+  width: 50%;
+}
+.controls .select-wrapper select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  font-size: inherit;
+  font-family: inherit;
+}
+.controls .select-wrapper #xSelect {
+  width: 100%;
+}
+.controls .select-wrapper::after {
+  content: "▾";
+  display: inline-block;
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #555;
+  font-size: 1rem;
+}
+.controls #submit-btn {
+  display: block;
+  text-align: center;
+  margin-top: auto;
+  margin-bottom: 0;
+  background-color: rgb(224, 144, 255);
+  color: rgb(21, 21, 21);
+}
+.controls #submit-btn:hover {
+  cursor: pointer;
+}
+
+.map {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+#canvas-container {
+  width: 440px;
+  height: 440px;
+  border: 1px solid #FFF;
+  margin-right: 10rem;
+  cursor: crosshair;
+}/*# sourceMappingURL=main.css.map */

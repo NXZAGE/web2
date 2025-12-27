@@ -1,0 +1,11 @@
+<header class="main-header">
+    <div class="logo item-group">
+      <div class="header-item" id="logo">
+        <h1>LAB2</h1>
+      </div>
+    </div>
+    <div class="item-group">
+      <div class="header-item">Nazaikin Egor</div>
+      <div class="header-item">ISU: 466828</div>
+    </div>
+</header>

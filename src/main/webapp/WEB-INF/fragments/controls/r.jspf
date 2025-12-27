@@ -1,0 +1,4 @@
+<div class="control">
+  <label class="parameter-label" for="rInput">R parameter:</label>
+  <input class="control-input" type="text" pattern="-?[0-9](.[0-9]+)?" id="rInput" value="3" min="1" step="0.1" name="r" />
+</div>

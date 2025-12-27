@@ -1,0 +1,16 @@
+<div class="control">
+  <label class="parameter-label" for="xSelect">X coordinate:</label>
+  <div class="select-wrapper">
+    <select class="control-input" id="xSelect" name="x">
+      <option id="x-opt--4" value="-4">-4</option>
+      <option id="x-opt--3" value="-3">-3</option>
+      <option id="x-opt--2" value="-2">-2</option>
+      <option id="x-opt--1" value="-1">-1</option>
+      <option id="x-opt-0" value="0">0</option>
+      <option id="x-opt-1" value="1">1</option>
+      <option id="x-opt-2" value="2">2</option>
+      <option id="x-opt-3" value="3">3</option>
+      <option id="x-opt-4" value="4">4</option>
+    </select>
+  </div>
+</div>

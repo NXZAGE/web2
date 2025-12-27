@@ -1,0 +1,13 @@
+@import "colors";
+
+$container-border-color: $font-color;
+
+
+#canvas-container {
+  width: $canvas-width;
+  height: $canvas-height;
+  border: 1px solid $container-border-color;
+  margin-right: $main-lr-shift;
+  cursor: crosshair;
+  // margin: 20px auto;
+}
